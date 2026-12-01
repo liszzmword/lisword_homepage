@@ -2,6 +2,18 @@
 // 홈 화면 "블로그" 칸(sections/blog.jsx)이 이 목록을 읽습니다.
 window.BLOG_LATEST = [
   {
+    "slug": "ai-news-2026-11-w4",
+    "title": "11월 4주차 AI 소식, 국가시험 AI 대책부터 젠슨 황 복귀까지",
+    "category": "ai-news",
+    "categoryLabel": "AI 소식",
+    "date": "2026-11-30",
+    "url": "/blog/ai-news-2026-11-w4/",
+    "cover": "/blog/images/ai-news-2026-11-w4/cover.jpg",
+    "coverWidth": 1600,
+    "coverHeight": 900,
+    "draft": false
+  },
+  {
     "slug": "ai-news-2026-11-w3",
     "title": "11월 3주차 AI 소식, 수능 AI 차단부터 앤트로픽 상장까지",
     "category": "ai-news",
@@ -21,18 +33,6 @@ window.BLOG_LATEST = [
     "date": "2026-11-16",
     "url": "/blog/ai-news-2026-11-w2/",
     "cover": "/blog/images/ai-news-2026-11-w2/cover.jpg",
-    "coverWidth": 1600,
-    "coverHeight": 900,
-    "draft": false
-  },
-  {
-    "slug": "ai-news-2026-11-w1",
-    "title": "11월 1주차 AI 소식, 엔비디아 CEO 조사와 GPT-6 Cyber",
-    "category": "ai-news",
-    "categoryLabel": "AI 소식",
-    "date": "2026-11-09",
-    "url": "/blog/ai-news-2026-11-w1/",
-    "cover": "/blog/images/ai-news-2026-11-w1/cover.jpg",
     "coverWidth": 1600,
     "coverHeight": 900,
     "draft": false

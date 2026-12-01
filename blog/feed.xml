@@ -6,7 +6,17 @@
     <atom:link href="https://www.lisword.co.kr/blog/feed.xml" rel="self" type="application/rss+xml" />
     <description>리즈워드(LISWORD) 블로그입니다. 대학·기업 교육 담당자를 위한 AI 교육 기획 가이드와 AI 소식을 정리합니다.</description>
     <language>ko-kr</language>
-    <lastBuildDate>Mon, 23 Nov 2026 00:00:00 +0900</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 00:00:00 +0900</lastBuildDate>
+    <item>
+      <title>11월 4주차 AI 소식, 국가시험 AI 대책부터 젠슨 황 복귀까지</title>
+      <link>https://www.lisword.co.kr/blog/ai-news-2026-11-w4/</link>
+      <guid isPermaLink="true">https://www.lisword.co.kr/blog/ai-news-2026-11-w4/</guid>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 +0900</pubDate>
+      <dc:creator>이인섭</dc:creator>
+      <category>AI 소식</category>
+      <description>2026년 11월 23일~29일 AI 소식 5건입니다. 수능 부정행위 474건과 국가시험 대책, 젠슨 황 엔비디아 CEO 복귀, 모두의 AI 12월 출시, 미공개 AI 안전 우려와 Claude 논란, AI 수학 증명을 다룹니다.</description>
+      <enclosure url="https://www.lisword.co.kr/blog/images/ai-news-2026-11-w4/cover.jpg" length="92186" type="image/jpeg" />
+    </item>
     <item>
       <title>11월 3주차 AI 소식, 수능 AI 차단부터 앤트로픽 상장까지</title>
       <link>https://www.lisword.co.kr/blog/ai-news-2026-11-w3/</link>
