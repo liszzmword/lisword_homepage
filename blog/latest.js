@@ -2,6 +2,18 @@
 // 홈 화면 "블로그" 칸(sections/blog.jsx)이 이 목록을 읽습니다.
 window.BLOG_LATEST = [
   {
+    "slug": "ai-news-2026-11-w5",
+    "title": "11월 5주차 AI 소식, AI 커닝 구속부터 젠슨 황 의회 증언까지",
+    "category": "ai-news",
+    "categoryLabel": "AI 소식",
+    "date": "2026-12-07",
+    "url": "/blog/ai-news-2026-11-w5/",
+    "cover": "/blog/images/ai-news-2026-11-w5/cover.jpg",
+    "coverWidth": 1600,
+    "coverHeight": 900,
+    "draft": false
+  },
+  {
     "slug": "ai-news-2026-11-w4",
     "title": "11월 4주차 AI 소식, 국가시험 AI 대책부터 젠슨 황 복귀까지",
     "category": "ai-news",
@@ -21,18 +33,6 @@ window.BLOG_LATEST = [
     "date": "2026-11-23",
     "url": "/blog/ai-news-2026-11-w3/",
     "cover": "/blog/images/ai-news-2026-11-w3/cover.jpg",
-    "coverWidth": 1600,
-    "coverHeight": 900,
-    "draft": false
-  },
-  {
-    "slug": "ai-news-2026-11-w2",
-    "title": "11월 2주차 AI 소식, 젠슨 황 사임부터 시험장 AI 커닝까지",
-    "category": "ai-news",
-    "categoryLabel": "AI 소식",
-    "date": "2026-11-16",
-    "url": "/blog/ai-news-2026-11-w2/",
-    "cover": "/blog/images/ai-news-2026-11-w2/cover.jpg",
     "coverWidth": 1600,
     "coverHeight": 900,
     "draft": false
