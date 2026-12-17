@@ -6,7 +6,17 @@
     <atom:link href="https://www.lisword.co.kr/blog/feed.xml" rel="self" type="application/rss+xml" />
     <description>리즈워드(LISWORD) 블로그입니다. 대학·기업 교육 담당자를 위한 AI 교육 기획 가이드와 AI 소식을 정리합니다.</description>
     <language>ko-kr</language>
-    <lastBuildDate>Mon, 07 Dec 2026 00:00:00 +0900</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 00:00:00 +0900</lastBuildDate>
+    <item>
+      <title>12월 1주차 AI 소식, GPT-6.3 Astra부터 수능 10년 제한법까지</title>
+      <link>https://www.lisword.co.kr/blog/ai-news-2026-12-w1/</link>
+      <guid isPermaLink="true">https://www.lisword.co.kr/blog/ai-news-2026-12-w1/</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0900</pubDate>
+      <dc:creator>이인섭</dc:creator>
+      <category>AI 소식</category>
+      <description>2026년 12월 7일~13일 AI 소식 5건입니다. 오픈AI GPT-6.3 Astra 공개, 구글 나노바나나 3, 메릴랜드주의 AI 사이버공격 비상사태, 수능 AI 부정행위 10년 응시제한법 통과, 타임 올해의 인물 다리오 아모데이를 다룹니다.</description>
+      <enclosure url="https://www.lisword.co.kr/blog/images/ai-news-2026-12-w1/cover.jpg" length="79845" type="image/jpeg" />
+    </item>
     <item>
       <title>11월 5주차 AI 소식, AI 커닝 구속부터 젠슨 황 의회 증언까지</title>
       <link>https://www.lisword.co.kr/blog/ai-news-2026-11-w5/</link>
