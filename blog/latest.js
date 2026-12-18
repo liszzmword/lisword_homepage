@@ -26,13 +26,13 @@ window.BLOG_LATEST = [
     "draft": false
   },
   {
-    "slug": "ai-news-2026-11-w4",
-    "title": "11월 4주차 AI 소식, 국가시험 AI 대책부터 젠슨 황 복귀까지",
-    "category": "ai-news",
-    "categoryLabel": "AI 소식",
-    "date": "2026-11-30",
-    "url": "/blog/ai-news-2026-11-w4/",
-    "cover": "/blog/images/ai-news-2026-11-w4/cover.jpg",
+    "slug": "bucheon-faculty-ai-tutor-2026",
+    "title": "교수 48명이 내 과목 AI 튜터를 직접 만들었습니다: 부천대 교원 AI 연수",
+    "category": "cases",
+    "categoryLabel": "교육 사례",
+    "date": "2026-12-07",
+    "url": "/blog/bucheon-faculty-ai-tutor-2026/",
+    "cover": "/blog/images/bucheon-faculty-ai-tutor-2026/cover.jpg",
     "coverWidth": 1600,
     "coverHeight": 900,
     "draft": false
