@@ -2,25 +2,25 @@
 // 홈 화면 "블로그" 칸(sections/blog.jsx)이 이 목록을 읽습니다.
 window.BLOG_LATEST = [
   {
-    "slug": "ai-news-2026-12-w1",
-    "title": "12월 1주차 AI 소식, GPT-6.3 Astra부터 수능 10년 제한법까지",
+    "slug": "ai-news-2026-12-w2",
+    "title": "12월 2주차 AI 소식, GPT-6.3 Astra부터 수능 10년 제한법까지",
     "category": "ai-news",
     "categoryLabel": "AI 소식",
     "date": "2026-12-14",
-    "url": "/blog/ai-news-2026-12-w1/",
-    "cover": "/blog/images/ai-news-2026-12-w1/cover.jpg",
+    "url": "/blog/ai-news-2026-12-w2/",
+    "cover": "/blog/images/ai-news-2026-12-w2/cover.jpg",
     "coverWidth": 1600,
     "coverHeight": 900,
     "draft": false
   },
   {
-    "slug": "ai-news-2026-11-w5",
-    "title": "11월 5주차 AI 소식, AI 커닝 구속부터 젠슨 황 의회 증언까지",
+    "slug": "ai-news-2026-12-w1",
+    "title": "12월 1주차 AI 소식, AI 커닝 구속부터 젠슨 황 의회 증언까지",
     "category": "ai-news",
     "categoryLabel": "AI 소식",
     "date": "2026-12-07",
-    "url": "/blog/ai-news-2026-11-w5/",
-    "cover": "/blog/images/ai-news-2026-11-w5/cover.jpg",
+    "url": "/blog/ai-news-2026-12-w1/",
+    "cover": "/blog/images/ai-news-2026-12-w1/cover.jpg",
     "coverWidth": 1600,
     "coverHeight": 900,
     "draft": false
