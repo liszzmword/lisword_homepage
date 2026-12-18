@@ -21,7 +21,12 @@
       "permanent": false
     },
     {
-      "source": "/blog/ai-news-2026-11-w5/:path*",
+      "source": "/blog/ai-news-2026-11-w5",
+      "destination": "/blog/ai-news-2026-12-w1/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/ai-news-2026-11-w5/",
       "destination": "/blog/ai-news-2026-12-w1/",
       "permanent": true
     }
